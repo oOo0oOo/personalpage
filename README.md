@@ -20,9 +20,6 @@ yarn run build
 
 Based on this [template](https://github.com/winstonrc/threejs-typescript-template).
 
-## Deploy It
-
-Pushing to github automatically builds and uploads via FTP using Github Actions.
 
 ## License
 
