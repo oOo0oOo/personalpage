@@ -310,6 +310,19 @@
       "title": "Work",
       "projects": [
         {
+          "id": "axiomatic",
+          "title": "Axiomatic AI",
+          "description": "<a target='_blank' href='https://axiomatic.ai/'>Axiomatic AI</a> builds verified AI for engineering, starting with photonic integrated circuits.<br><br>I work there as an AI Engineer.",
+          "link": {
+            "url": "https://axiomatic.ai/",
+            "text": "Axiomatic AI"
+          },
+          "technologies": [
+            "agents",
+            "lean"
+          ]
+        },
+        {
           "id": "mathinc",
           "title": "Math, Inc.",
           "description": "<a target='_blank' href='https://math.inc/'>Math, Inc.</a> builds AI systems for machine-checked mathematics.<br><br>As a Founding Research Engineer I worked on large-scale autoformalization in <a target='_blank' href='https://lean-lang.org/'>Lean 4</a>.",
@@ -785,7 +798,7 @@
         {
           "id": "biography",
           "title": "Biography",
-          "description": "Hi, I am Oliver Dressler.<br><br>Software engineer with a PhD from ETH Zürich. I build systems where software meets hard problems: AI for machine-checked mathematics in <a target='_blank' href='https://lean-lang.org/'>Lean 4</a>, quantitative investment platforms and automated scientific instruments.<br><br>These days I mostly build tools that let AI agents do real work: proving theorems in Lean, apps for ChatGPT and MCP servers.<br><br>Located in Switzerland.<br><br>Check out my current <a href='#work'>work</a>.",
+          "description": "Hi, I am Oliver Dressler.<br><br>Software engineer with a PhD from ETH Zürich. I build systems where software meets hard problems: AI for machine-checked mathematics in <a target='_blank' href='https://lean-lang.org/'>Lean 4</a>, quantitative investment platforms and automated scientific instruments.<br><br>These days I mostly build tools that let AI agents do real work: proving theorems in Lean, apps for ChatGPT and MCP servers.<br><br>Currently at Axiomatic AI, building verified AI for engineering.<br><br>Located in Switzerland.<br><br>Check out my current <a href='#work'>work</a>.",
           "media": {
             "type": "img",
             "url": "biography.png"
@@ -816,7 +829,7 @@
         {
           "id": "contact",
           "title": "Contact",
-          "description": "Work inquiries (freelance, contract, advising): <a href='mailto:work@oli.show'>work@oli.show</a><br><br>Quick questions: write to <a target='_blank' href='https://signal.me/#eu/D0UDRjo6cTHMOHcPG6fT2-EjoXjA_5vzpsybGPidlw2cEn61xPlGdrExAYpLPO_b'>notquiteoliver.01</a> on Signal (scan the code). <a target='_blank' href='https://oli.show/assistant/'>Not Quite Oliver</a> is my AI assistant: it answers first and passes everything on to me.<br><br>Anything else: <a href='m&#97;&#105;lto&#58;&#104;ey&#64;%&#54;&#70;li&#46;sh&#111;w'>h&#101;y&#64;oli&#46;sho&#119;</a>",
+          "description": "Currently at Axiomatic AI. Occasional advising: <a href='mailto:work@oli.show'>work@oli.show</a><br><br>Quick questions: write to <a target='_blank' href='https://signal.me/#eu/D0UDRjo6cTHMOHcPG6fT2-EjoXjA_5vzpsybGPidlw2cEn61xPlGdrExAYpLPO_b'>notquiteoliver.01</a> on Signal (scan the code). <a target='_blank' href='https://oli.show/assistant/'>Not Quite Oliver</a> is my AI assistant: it answers first and passes everything on to me.<br><br>Anything else: <a href='m&#97;&#105;lto&#58;&#104;ey&#64;%&#54;&#70;li&#46;sh&#111;w'>h&#101;y&#64;oli&#46;sho&#119;</a>",
           "media": {
             "type": "img",
             "url": "signal-qr.png"
@@ -1057,6 +1070,11 @@
       "id": "c",
       "icon": "mdi/language-c",
       "title": "C"
+    },
+    {
+      "id": "agents",
+      "icon": "mdi/robot-outline",
+      "title": "Agents"
     }
   ],
   "HOSTED_PROJECTS": [
